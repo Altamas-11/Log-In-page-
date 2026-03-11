@@ -1,0 +1,44 @@
+<!DOCTYPE html
+<html lang="en">
+<head>
+    <meta charset="UTF-8"ompatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Information</title>
+    <link rel="stylesheet" href="styled.css">
+</head>
+<body>
+    <div class="container">
+    <form action="action_page.php"></form>
+    <h1 class="main_heading">Contact Information</h1>
+    <p>Required Fields Are followed By *</p>
+    <label for="fname">First Name: * </label>
+    <input type="text" id="fname" name="firstname" placeholder="Your Name..">
+    <label for="lname">Last Name: * </label>
+    <input type="text" id="lname" name="Lastname" placeholder="Surname">
+    <fieldset>
+        <legend>Gender</legend>
+        <p>
+            Male <input type="radio" name="gender" id="Male">
+            Female <input type="radio" name="gender" id="Female">
+        </p>
+    </fieldset>
+    <p>
+        Country:
+         <select name="Country" id="Country">
+         <option value="">--Select Your Country--</option>
+         <option value="Australia">Australia</option>
+         <option value="Usa">Usa</option>
+         <option value="India">India</option>
+        </select>
+    </p>
+    <p> 
+        Address: 
+        <textarea name="Address" id="Address" placeholder="Write Your Address" cols="80" rows="10"></textarea>
+    </p>
+    <p>Email: <input type="Email" name="Email" id="Email"></p>
+<input type="submit" value="Submit">
+
+    </div>
+
+</body>
+</html>
